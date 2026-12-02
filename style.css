@@ -1,0 +1,50 @@
+/* General page styles */
+body{
+font-family: Arial, Helvetica, sans-serif;
+background-color:azure;
+color: lightslategray;
+margin: 0%;
+padding: 0%;
+}
+
+/* Header styles */
+header{
+background-color: lightblue;
+padding: 20;
+text-align: center;
+}
+header h1{
+margin: 0;
+padding: 20px;
+text-shadow: 2px 2px #000;
+}
+
+/* Navigation styles */
+nav a{
+color: azure;
+text-decoration: none;
+margin: 0 10px;
+}
+
+nav a:hover{
+color: darkslategray;
+}
+
+/* section styles */
+section{
+padding: 20px;
+
+}
+
+section h2{
+color: dimgrey;
+border-bottom: #000;
+}
+
+/* image styles */
+img{
+margin-top: 10px;
+border:3px#000 ;
+width: 150px; ;
+
+}
